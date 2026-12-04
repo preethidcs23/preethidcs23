@@ -1,18 +1,18 @@
 ## Hi 👋, I'm Preethi Reddy
-Hi 👋, I'm Preethi Reddy
 Computer Science Engineering Undergraduate
 Learning programming, developing problem-solving skills and working on academic projects.
 <!--
 **preethidcs23/preethidcs23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Pursuing B.E. in Computer Science and Engineering.
+- 🌱 Currently learning C and Python.
+- 💻 Practising programming and problem-solving.
+- 🔭 Working on academic projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Languages and Tools
+- C
+- Python
+- Arduino
+- Git & GitHub
+- VS Code
